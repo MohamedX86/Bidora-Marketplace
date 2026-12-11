@@ -1,5 +1,7 @@
 # Bidora — Online Shopping & Auction Platform
 
+> **Bidora — Shop. Sell. Bid.**
+
 Bidora is an eBay-inspired marketplace where users can buy products at a fixed price, bid in live auctions,
 open their own store and sell, and scan product barcodes to compare prices between stores.
 
